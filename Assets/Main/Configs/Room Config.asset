@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3a567bb9b104356bb5ea6deb410a33a, type: 3}
+  m_Name: Room Config
+  m_EditorClassIdentifier: Assembly-CSharp::RoomConstructConfig
+  <RoomMat>k__BackingField: {fileID: 2100000, guid: e85f8c805d794cd428499ac25d30c889, type: 2}
+  <SideMat>k__BackingField: {fileID: 2100000, guid: 1b726910240ef714f95d7b661e0c892c, type: 2}
+  <DoorMat>k__BackingField: {fileID: 2100000, guid: cc9f624403dbad449921ba3efe37a15d, type: 2}
+  <ViewPrefab>k__BackingField: {fileID: 6848230947528223573, guid: 2a0db61940a0d224d8b48945a8f6a7bd, type: 3}
+  <size>k__BackingField: {x: 12, y: 12}
+  <doorWidth>k__BackingField: 3
+  <doorHeight>k__BackingField: 0.3
+  <wallHeight>k__BackingField: 0.3
+  <crossHeight>k__BackingField: 3
+  <crossWidth>k__BackingField: 0.3
+  <layerMask>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 64
